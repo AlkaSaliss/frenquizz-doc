@@ -1,91 +1,67 @@
-**Politique de Confidentialité de FreNQuizz**
+# Politique de confidentialité de FreNQuizz
 
-**Dernière mise à jour :** 25/04/2025
+**Dernière mise à jour : 30 novembre 2026**
 
------
-> ***Note Importante***: 
-Cette application n'est affiliée à aucun service gouvernemental. Elle est fournie gratuitement comme un support d'aide pour se préparer aux questions couramment posées lors de l'entretien que doivent passer les candidats à l'acquisition de la nationalité Française. Une partie des questions est basée sur ma propre expérience (ayant déjà passé cet entretien) et une partie de ces questions est tirée du livret de citoyen: https://www.immigration.interieur.gouv.fr/Integration-et-Acces-a-la-nationalite/La-nationalite-francaise/Le-livret-du-citoyen
-> 
------
+FreNQuizz est proposée par **Alkalin**. Pour vos données ou une demande de suppression : **frenquizz@gmail.com**.
 
-Bienvenue sur FreNQuizz ! Cette politique de confidentialité explique comment l'application collecte, utilise, partage et protège les informations des utilisateurs ("vous") de l'application mobile FreNQuizz ("Application").
+L’application prépare à des quiz civiques CR/CSP et à des révisions liées à la naturalisation. Elle est indépendante et ne représente aucune administration française. Les sources publiques sont indiquées dans l’application et sa fiche Google Play. La présente page décrit les traitements de données ; elle ne constitue pas une condition supplémentaire pour utiliser les quiz sans compte.
 
-En utilisant l'Application, vous acceptez les termes de cette Politique de Confidentialité. Si vous n'êtes pas d'accord avec cette politique, veuillez ne pas utiliser l'Application.
+## 1. Entraînement sans compte et données locales
 
-**1. Informations que nous collectons**
+Les questions, choix de réponse, réponses données, résultats, dates, parcours, versions de contenu et sessions en cours sont conservés sur l’appareil pour permettre la reprise, les corrections, la révision des erreurs et la progression. L’entraînement sans compte ne nécessite pas de fournir une adresse e-mail. L’ouverture des sources et des liens externes transmet une requête au site concerné.
 
-Nous collectons différents types d'informations pour fournir et améliorer notre Application :
+Effacer le stockage de FreNQuizz dans les réglages Android efface les données locales de l’application. Cette action ne supprime ni un compte ni les données déjà synchronisées. La déconnexion ne supprime pas l’historique.
 
-*   **Informations de compte :** Lorsque vous créez un compte, nous collectons :
-    *   Votre adresse e-mail (pour l'authentification, la communication et la récupération de mot de passe).
-    *   Votre nom d'utilisateur / pseudo (choisi lors de l'inscription, affiché dans l'Application).
-    *   Un identifiant utilisateur unique (généré par notre système d'authentification Firebase).
-    *   Le statut de vérification de votre adresse e-mail.
-    *   Les informations relatives à votre mot de passe sont gérées de manière sécurisée par notre fournisseur d'authentification (Firebase Auth) et ne sont pas directement accessibles par nous en clair.
-*   **Données de performance aux quiz :** Lorsque vous complétez des quiz en mode QCM, nous enregistrons :
-    *   L'identifiant du quiz (thème, ex: "Histoire").
-    *   La source du quiz (ex: "livret", "divers").
-    *   Le nombre de réponses correctes.
-    *   Le nombre total de questions.
-    *   Le score en pourcentage.
-    *   L'horodatage (timestamp) de la fin du quiz.
-    *   Ces données sont associées à votre identifiant utilisateur pour afficher vos statistiques personnelles. Nous ne stockons pas vos réponses spécifiques à chaque question dans cette section.
-*   **Données d'utilisation (éventuelles) :** Nous pouvons collecter des informations techniques et d'utilisation de base pour améliorer l'Application, telles que :
-    *   Les interactions générales avec l'Application (pages visitées, fonctionnalités utilisées).
-    *   Les rapports de plantage (crash logs).
-    *   Des informations techniques anonymisées sur l'appareil (modèle, version du système d'exploitation) fournies par les services tiers (ex: Firebase).
+## 2. Compte Firebase
 
-**2. Comment nous utilisons vos informations**
+Un compte facultatif utilise Firebase Authentication pour gérer l’adresse e-mail, l’identifiant utilisateur, le statut de vérification et les identifiants d’authentification. Le mot de passe est traité par Firebase Authentication et n’est pas stocké en clair dans l’historique des quiz. Il sert à la connexion et peut être demandé pour confirmer l’identité avant une suppression. Les anciens comptes peuvent conserver un pseudo ou nom d’affichage ; le parcours actuel d’inscription n’en demande pas.
 
-Nous utilisons les informations collectées aux fins suivantes :
+Des e-mails techniques peuvent être envoyés pour la vérification de l’adresse ou la réinitialisation du mot de passe. La récupération du compte est accessible depuis « Mot de passe oublié ? » sur l’écran de connexion.
 
-*   **Fournir et gérer l'Application :** Créer et maintenir votre compte, vous authentifier, sauvegarder et afficher vos résultats de quiz et statistiques.
-*   **Personnaliser votre expérience :** Afficher votre nom d'utilisateur.
-*   **Améliorer l'Application :** Analyser les données d'utilisation (si collectées) et les rapports de plantage pour identifier les problèmes et améliorer les fonctionnalités et la performance.
-*   **Communiquer avec vous :** Envoyer des e-mails pour la vérification de compte, la réinitialisation de mot de passe ou d'autres communications importantes concernant votre compte ou l'Application.
-*   **Assurer la sécurité :** Protéger contre la fraude, les abus et assurer la sécurité de nos services.
+## 3. Résultats, réponses et synchronisation
 
-**3. Partage de vos informations**
+Lorsqu’un compte est utilisé, l’application peut synchroniser dans Cloud Firestore les résultats associés à son identifiant : parcours et thème, questions et choix présentés, **réponses individuelles**, réponses correctes de référence, score, dates, identifiant de tentative et version du contenu. Les questions à revoir et les réponses incorrectes peuvent également être conservées pour la révision.
 
-Nous ne vendons pas vos informations personnelles. Nous pouvons partager vos informations uniquement dans les cas suivants :
+L’import des essais réalisés en tant qu’invité est une action explicite proposée dans « Ma progression ». Les entraînements effectués avec un compte sont enregistrés pour ce compte. Des marqueurs locaux d’import peuvent subsister afin d’éviter de réimporter les mêmes anciens résultats.
 
-*   **Avec des fournisseurs de services tiers :** Nous utilisons Firebase (un service de Google) pour l'authentification (Firebase Auth) et la base de données (Firestore) qui héberge vos informations de compte et vos résultats de quiz. Firebase a ses propres politiques de confidentialité que nous vous encourageons à consulter. D'autres services tiers (ex: pour l'analyse ou les rapports de plantage) peuvent être utilisés et auront accès aux données nécessaires pour fournir leurs services.
-*   **Pour des raisons légales :** Si requis par la loi, une procédure légale, ou pour protéger nos droits, notre propriété, ou la sécurité de nos utilisateurs ou du public.
+Ces données permettent la reprise, l’historique, les corrections, les statistiques et la synchronisation entre appareils. Les indicateurs ne constituent pas une prédiction de réussite à l’examen.
 
-**4. Sécurité des données**
+## 4. Classement et statistiques
 
-Nous prenons la sécurité de vos informations au sérieux et utilisons des mesures techniques et organisationnelles raisonnables pour les protéger contre l'accès non autorisé, la modification, la divulgation ou la destruction. Nous nous appuyons notamment sur les mesures de sécurité fournies par notre partenaire Firebase. Cependant, aucune méthode de transmission sur Internet ou de stockage électronique n'est totalement sécurisée.
+Des fonctions serveur calculent des totaux de scores et de participations liés à l’identifiant du compte. Ils servent aux statistiques et au classement relatif affiché dans l’application. Les traitements peuvent produire des journaux techniques contenant un identifiant et des informations de traitement.
 
-**5. Conservation des données**
+## 5. Prestataires et données techniques
 
-Nous conservons vos informations personnelles (compte et résultats de quiz) aussi longtemps que votre compte est actif ou que nécessaire pour vous fournir les services de l'Application. Si vous supprimez votre compte via la fonctionnalité prévue dans l'Application, les données associées à votre compte (informations de compte, résultats de quiz) seront supprimées de nos bases de données actives, sous réserve des délais techniques et des obligations légales éventuelles de conservation.
+Firebase (Google) fournit l’authentification et la base de données. Le service Expo peut vérifier ou télécharger des mises à jour. Ces services et l’hébergement traitent les données techniques nécessaires à leur fonctionnement, par exemple les requêtes réseau et informations techniques associées. Les pratiques des prestataires sont décrites dans leurs propres politiques :
 
-**6. Vos droits**
+- [Confidentialité Google](https://policies.google.com/privacy)
+- [Confidentialité et sécurité Firebase](https://firebase.google.com/support/privacy)
+- [Confidentialité Expo](https://expo.dev/privacy)
 
-Selon votre localisation, vous pouvez disposer de certains droits concernant vos informations personnelles :
+Aucun SDK publicitaire ni événement personnalisé d’analyse de navigation n’est intégré dans le parcours examiné. Cela ne signifie pas qu’aucune donnée technique n’est traitée par les services utilisés. Si l’application affiche des images ou ouvre des sources externes, leurs hébergeurs reçoivent les requêtes correspondantes.
 
-*   **Droit d'accès :** Vous pouvez demander à accéder aux informations personnelles que nous détenons sur vous
-*   **Droit de rectification :** Vous pouvez demander la correction d'informations inexactes ou incomplètes (vous pouvez généralement modifier votre nom d'utilisateur via les paramètres futurs de l'application, si disponibles).
-*   **Droit à l'effacement ("Droit à l'oubli") :** Vous pouvez supprimer votre compte et les données associées directement depuis l'Application. Pour toute autre demande d'effacement, veuillez nous contacter.
-*   **Droit à la portabilité :** Vous pouvez demander une copie de vos données dans un format structuré.
+Nous ne vendons pas les données personnelles. Les prestataires accèdent aux données nécessaires à leurs services. Des informations peuvent être communiquées lorsque la loi l’impose. Les catégories et exceptions de la rubrique « Sécurité des données » de Google Play doivent être lues avec la présente politique.
 
-Pour exercer ces droits (autres que la suppression de compte via l'application), veuillez nous contacter à l'adresse indiquée ci-dessous. Nous pourrons vous demander de vérifier votre identité.
+## 6. Conservation et sécurité
 
-**7. Confidentialité des enfants**
+Le code de l’application ne prévoit pas d’expiration automatique des comptes et résultats. Ils restent conservés pour fournir les fonctionnalités jusqu’à suppression ou demande correspondante, sous réserve des obligations légales applicables. La déconnexion n’efface pas ces données. Les journaux techniques et sauvegardes des prestataires suivent leurs propres mécanismes ; aucune suppression immédiate et simultanée de toutes les sauvegardes n’est promise.
 
-L'Application n'est pas destinée aux enfants de moins de 13 ans. Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants de moins de 13 ans. Si nous apprenons que nous avons collecté de telles informations sans le consentement parental vérifiable, nous prendrons des mesures pour les supprimer.
+Les échanges avec Firebase sont chiffrés en transit. Les données locales sont conservées dans le stockage de l’application ; elles ne font pas l’objet d’un chiffrement applicatif supplémentaire par FreNQuizz. La sécurité dépend également de la protection de votre appareil et de votre compte. Aucun système ne garantit une absence totale de risque.
 
-**8. Services Tiers**
+## 7. Suppression du compte et des données
 
-Comme mentionné, nous utilisons Firebase pour des fonctionnalités essentielles. Vous pouvez consulter la politique de confidentialité de Google/Firebase ici : [https://policies.google.com/privacy](https://policies.google.com/privacy)
+[Demander la suppression du compte, y compris sans accès à l’application](suppression.html).
 
-**9. Modifications de cette Politique de Confidentialité**
+Dans l’application, connectez-vous puis utilisez le menu de suppression du compte. Une confirmation de votre identité peut être nécessaire. L’application demande la suppression des résultats et questions à revoir dans Firestore, du classement, puis du compte Firebase Authentication et de l’historique local associé. En cas d’erreur réseau ou d’authentification, l’opération peut être partielle et doit être réessayée ou signalée au support. Les marqueurs locaux empêchant un ancien import et les journaux/sauvegardes techniques peuvent subsister selon leur finalité et les mécanismes des prestataires.
 
-Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre. Nous vous informerons de tout changement important en publiant la nouvelle politique sur cette page ou via une notification dans l'Application. Nous vous encourageons à consulter régulièrement cette politique. Votre utilisation continue de l'Application après la publication des modifications constitue votre acceptation de ces changements.
+Sans accès à l’application ou au compte, écrivez à **frenquizz@gmail.com** depuis l’adresse du compte si possible, en précisant « Suppression du compte FreNQuizz ». Le support peut vérifier que vous êtes titulaire du compte avant de traiter la demande. **N’envoyez jamais de mot de passe ni de document d’identité.**
 
-**10. Nous Contacter**
+## 8. Autres demandes concernant vos données
 
-Si vous avez des questions concernant cette Politique de Confidentialité, veuillez nous contacter à :
-**frenquizz@gmail.com**
+Vous pouvez contacter le support pour demander accès, rectification, effacement ou copie de vos données et pour toute question sur leur traitement, selon les droits applicables à votre situation. Aucun changement de pseudo ou export automatique dans l’application n’est promis par cette page.
 
----
+L’application n’est pas destinée aux enfants de moins de 13 ans. Si des données d’un enfant ont été communiquées par erreur, contactez le support pour demander leur suppression.
+
+## 9. Évolution de la politique et contact
+
+Cette page peut être mise à jour pour décrire les fonctionnalités et traitements réellement utilisés. La date de mise à jour figure en tête. Pour toute question : **frenquizz@gmail.com**.
